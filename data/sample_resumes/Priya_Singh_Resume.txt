@@ -1,0 +1,21 @@
+Priya Singh
+Backend Engineer
+Email: priya.singh@example.com | Phone: +91 9811223344 | Pune, India
+
+PROFESSIONAL SUMMARY:
+Dedicated Backend Developer with 3.8 years of hands-on experience in building secure, robust web applications in Python and Django. Skilled in PostgreSQL, AWS cloud services, and Docker.
+
+WORK EXPERIENCE:
+Backend Developer - Apex Innovations (2022 - Present)
+- Developed and maintained core API backends in Python and Django for e-commerce platforms.
+- Managed database migrations to PostgreSQL and provisioned AWS EC2 and S3 resources.
+- Packaged services into Docker containers for streamlined deployment.
+
+Junior Developer - DataCraft Systems (2020 - 2022)
+- Wrote clean Python scripts for data ingestion and managed SQL databases.
+
+TECHNICAL SKILLS:
+Python, Django, PostgreSQL, SQL, Docker, AWS, Git, Linux
+
+EDUCATION:
+B.E. Information Technology - Pune University

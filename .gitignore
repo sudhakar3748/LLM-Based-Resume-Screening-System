@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and local configuration
+.env
+.env.*
+*.sqlite3
+*.db
+
+# Uploads and local generated data
+uploads/
+
+# macOS
+.DS_Store
+
+# Frontend dependencies and build output
+node_modules/
+dist/

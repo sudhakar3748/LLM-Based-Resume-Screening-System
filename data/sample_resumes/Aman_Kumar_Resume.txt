@@ -1,0 +1,17 @@
+Aman Kumar
+Junior Python Developer
+Email: aman.kumar@example.com | Phone: +91 9988776655
+
+SUMMARY:
+Passionate Junior Software Developer with 2.1 years of experience in Python and Flask development. Eager to expand skills into modern async frameworks and cloud infrastructure.
+
+EXPERIENCE:
+Junior Software Engineer - SoftSolutions Pvt Ltd (2024 - Present)
+- Developed RESTful APIs with Python and Flask.
+- Created SQL database queries for reporting modules.
+
+TECHNICAL SKILLS:
+Python, Flask, SQL, MySQL, Git, HTML/CSS
+
+EDUCATION:
+Master of Computer Applications (MCA) - NIT Trichy

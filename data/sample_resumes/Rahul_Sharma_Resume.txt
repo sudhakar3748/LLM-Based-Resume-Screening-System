@@ -1,0 +1,23 @@
+Rahul Sharma
+Senior Software Engineer
+Email: rahul.sharma@example.com | Phone: +91 9876543210 | Bangalore, India
+
+PROFESSIONAL SUMMARY:
+Results-driven Backend Engineer with 4.2 years of experience designing, scaling, and deploying microservices using Python, FastAPI, and PostgreSQL. Experienced in AWS cloud architecture, Docker containerization, and REST APIs.
+
+WORK EXPERIENCE:
+Senior Software Engineer - TechVanguard Solutions (2022 - Present)
+- Engineered scalable microservice backends using FastAPI and async PostgreSQL, increasing response times by 35%.
+- Implemented Docker containerization and automated deployments to AWS ECS.
+- Designed database schemas and optimized SQL queries on multi-million row PostgreSQL tables.
+
+Software Engineer - CloudScale Labs (2020 - 2022)
+- Built internal REST APIs with Python and integrated Redis caching layers.
+- Collaborated on CI/CD pipelines and unit testing.
+
+TECHNICAL SKILLS:
+Languages: Python, SQL, Bash
+Frameworks & Tools: FastAPI, Docker, PostgreSQL, AWS (S3, ECS, RDS), Redis, Git, REST APIs
+
+EDUCATION:
+B.Tech in Computer Science - IIT Delhi (2016 - 2020)

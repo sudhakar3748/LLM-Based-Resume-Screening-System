@@ -1,0 +1,17 @@
+Neha Gupta
+Senior Frontend Engineer
+Email: neha.gupta@example.com | Phone: +91 9665544332
+
+SUMMARY:
+Frontend specialist with 3.5 years of experience developing sleek, accessible web applications in React and TypeScript. Passionate about state management, animations, and high lighthouse scores.
+
+EXPERIENCE:
+Frontend Engineer - PixelPerfect Technologies (2022 - Present)
+- Built interactive client-facing dashboards using React and Next.js.
+- Integrated backend REST APIs and optimized Core Web Vitals.
+
+TECHNICAL SKILLS:
+React, JavaScript, TypeScript, Next.js, CSS, REST APIs, Git, Docker
+
+EDUCATION:
+B.Tech in Computer Science - Delhi Technological University

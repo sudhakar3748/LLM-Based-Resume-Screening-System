@@ -1,0 +1,17 @@
+Rohit Patel
+Machine Learning & NLP Specialist
+Email: rohit.patel@example.com | Phone: +91 9776655443
+
+SUMMARY:
+AI Researcher and ML Engineer with 3.0 years of experience building Natural Language Processing and Deep Learning pipelines. Specializing in PyTorch, Scikit-Learn, and LLM RAG implementations.
+
+EXPERIENCE:
+Machine Learning Engineer - NeuroAI Labs (2023 - Present)
+- Implemented RAG search architectures using LangChain and FAISS vector indices.
+- Fine-tuned transformer models for sentiment and entity extraction in PyTorch.
+
+TECHNICAL SKILLS:
+Python, Machine Learning, PyTorch, Scikit-Learn, NLP, Large Language Models, FAISS, Pandas, NumPy
+
+EDUCATION:
+M.S. in Artificial Intelligence - IIIT Hyderabad
